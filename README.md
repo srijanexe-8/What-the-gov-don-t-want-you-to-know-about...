@@ -1,6 +1,6 @@
 # THE BLACK ARCHIVE
 
-![Chill Guy Meme](lol.png)
+<img src="assets/chill-guy.png" width="400">
 
 ## Introduction
 
